@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro Pro - ViaCEP</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 Cadastro de Usuário</h1>
+            <p>Preencha os dados abaixo para continuar</p>
+        </header>
+
+        <form id="cadastroForm">
+            <div class="input-group">
+                <label for="nome">Nome Completo</label>
+                <input type="text" id="nome" placeholder="Digite seu nome" required>
+            </div>
+            
+            <div class="input-group">
+                <label for="cep">CEP</label>
+                <input type="text" id="cep" placeholder="00000-000" maxlength="9" required>
+            </div>
+            
+            <div class="row">
+                <div class="input-group">
+                    <label for="logradouro">Endereço</label>
+                    <input type="text" id="logradouro" placeholder="Rua, Av...">
+                </div>
+                <div class="input-group">
+                    <label for="bairro">Bairro</label>
+                    <input type="text" id="bairro" placeholder="Seu bairro">
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="input-group">
+                    <label for="cidade">Cidade</label>
+                    <input type="text" id="cidade" placeholder="Sua cidade">
+                </div>
+                <div class="input-group small">
+                    <label for="estado">UF</label>
+                    <input type="text" id="estado" placeholder="Ex: SP">
+                </div>
+            </div>
+            
+            <button type="submit" id="btnFinalizar">Finalizar Cadastro</button>
+        </form>
+        <div id="mensagem"></div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

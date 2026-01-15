@@ -1,0 +1,77 @@
+:root {
+    --primary: #4a90e2;
+    --success: #2ecc71;
+    --bg: #f5f7fa;
+    --text: #333;
+}
+
+body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: white;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    width: 100%;
+    max-width: 450px;
+}
+
+header h1 { margin: 0 0 10px 0; font-size: 1.5rem; }
+header p { color: #888; margin-bottom: 30px; font-size: 0.9rem; }
+
+.input-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #666;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #edf2f7;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 1rem;
+    transition: all 0.2s;
+}
+
+input:focus {
+    border-color: var(--primary);
+    outline: none;
+    background: #fff;
+}
+
+.row { display: flex; gap: 10px; }
+.small { flex: 0 0 80px; }
+
+button {
+    width: 100%;
+    background: var(--success);
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: opacity 0.2s;
+}
+
+button:hover { opacity: 0.9; }
